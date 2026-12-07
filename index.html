@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sampurna Nath — Electrical Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Sampurna Nath, Electrical Engineering student at SIUE: industrial PLC control panels, power distribution design, STM32 embedded systems, analog circuits and research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e8e9e4,#121518);--panel:light-dark(#ffffff,#1b1f23);--ink:light-dark(#14181c,#e9ebe6);--mute:light-dark(#4d555c,#a3abb2);--line:light-dark(#c7cac2,#2e343a);--blue:light-dark(#1f5fbf,#6ea2ff);--org:#f26b1d;--deep:light-dark(#14181c,#0b0d0f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+a{color:var(--blue)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--deep);color:#e9ebe6;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-weight:800;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav b i{width:12px;height:12px;border-radius:50%;background:var(--org);box-shadow:0 0 10px var(--org)}
+nav a{color:#e9ebe6;text-decoration:none;font-size:15px;padding:8px 0}
+nav a:hover{color:var(--org)}
+@media(max-width:600px){nav b{width:100%}}
+</style>
+<nav><div class="wrap"><b><i></i>Sampurna Nath</b><a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,56px);font-weight:800}
+.hero p{color:var(--mute);max-width:34em;margin:18px 0 0}
+.role{font-size:19px;color:var(--ink)!important;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--org);border-color:var(--org);color:#14181c}
+.seek{margin-top:26px;border-left:4px solid var(--blue);padding:6px 0 6px 14px;font-size:15px;color:var(--mute)}
+.seek strong{color:var(--ink)}
+.dia{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;box-shadow:0 18px 40px -24px rgba(0,0,0,.45)}
+.dia svg{width:100%;height:auto;display:block}
+.dia figcaption{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);margin-top:8px;padding-top:8px;font-size:13px;color:var(--mute)}
+.flow{stroke-dasharray:6 8;animation:f 1.6s linear infinite}
+@keyframes f{to{stroke-dashoffset:-28}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Sampurna Nath</h1>
+    <p class="role">Electrical Engineering student at Southern Illinois University Edwardsville. I build control panels, embedded systems and power distribution designs.</p>
+    <p>I've wired and tested more than 50 PLC-controlled industrial panels, and I'm working toward designing the electrical systems that run factories and large facilities.</p>
+    <div class="cta"><a class="btn p" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    <p class="seek"><strong>Looking for:</strong> Spring and Summer 2027 internships or co-ops in controls and automation, panel design, or power distribution, in the St. Louis area. B.S.E.E. expected Fall 2027.</p>
+  </div>
+  <figure class="dia" style="margin:0">
+    <svg viewBox="0 0 640 400" role="img" aria-label="One-line diagram: generator, step-up transformer, transmission, distribution panel, PLC control panel, motor and lighting loads">
+      <g fill="none" stroke="currentColor" stroke-width="1" opacity=".09"><path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M0 240H640M0 280H640M0 320H640M0 360H640M40 0V400M80 0V400M120 0V400M160 0V400M200 0V400M240 0V400M280 0V400M320 0V400M360 0V400M400 0V400M440 0V400M480 0V400M520 0V400M560 0V400M600 0V400"/></g>
+      <g stroke="var(--ink)" stroke-width="2.5" fill="var(--panel)">
+        <circle cx="128" cy="210" r="24"/>
+        <path d="M114 212 q7 -12 14 0 t14 0" fill="none"/>
+      </g>
+      <g stroke="var(--ink)" stroke-width="2.5" fill="none">
+        <path d="M152 210H190"/><path d="M234 210H300"/><path d="M300 210V120H376"/><path d="M300 210V300H376"/>
+      </g>
+      <path class="flow" d="M152 210H190M234 210H300V120H376M300 210V300H376" stroke="var(--org)" stroke-width="2.5" fill="none"/>
+      <g stroke="var(--ink)" stroke-width="2.5" fill="var(--panel)"><circle cx="203" cy="210" r="14"/><circle cx="221" cy="210" r="14" fill="none"/></g>
+      <rect x="376" y="90" width="92" height="60" rx="4" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/>
+      <g stroke="var(--mute)" stroke-width="2"><path d="M392 106h24M392 118h24M392 130h24M430 106h24M430 118h24M430 130h24"/></g>
+      <rect x="376" y="262" width="92" height="76" rx="4" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/>
+      <rect x="386" y="272" width="44" height="26" rx="2" fill="#1f5fbf"/>
+      <g fill="#e9ebe6"><rect x="390" y="277" width="4" height="16"/><rect x="397" y="277" width="4" height="16"/><rect x="404" y="277" width="4" height="16"/><rect x="411" y="277" width="4" height="16"/></g>
+      <circle cx="448" cy="284" r="7" fill="var(--org)"/><circle cx="448" cy="284" r="12" fill="var(--org)" opacity=".2"/>
+      <g stroke="var(--blue)" stroke-width="2"><path d="M390 312h68M390 320h68M390 328h50"/></g>
+      <g stroke="var(--ink)" stroke-width="2.5" fill="none"><path d="M468 120H540"/><path d="M468 300H540"/></g>
+      <g stroke="var(--ink)" stroke-width="2.5" fill="var(--panel)"><circle cx="560" cy="300" r="20"/><circle cx="560" cy="120" r="16"/></g>
+      <text x="560" y="306" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="17" fill="var(--ink)">M</text>
+      <path d="M549 109 L571 131 M571 109 L549 131" stroke="var(--ink)" stroke-width="2"/>
+      <g font-family="Archivo" font-size="13" fill="var(--mute)">
+        <text x="98" y="256">Generator</text>
+        <text x="182" y="246">Step-up</text>
+        <text x="376" y="80">Distribution</text>
+        <text x="376" y="358">PLC control panel</text>
+        <text x="536" y="94">Lighting</text>
+        <text x="540" y="344">Motor</text>
+      </g>
+    </svg>
+    <figcaption><span>One-line diagram: generation to the loads</span><span>Sheet 1 of 1</span></figcaption>
+  </figure>
+</div></header>
+
+<style>
+.about{background:var(--panel);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:62ch}
+.int{border-left:4px solid var(--org);padding-left:14px}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.facts li{border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:15px;color:var(--mute)}
+.facts b{display:block;color:var(--ink);font-size:16px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band about"><div class="wrap">
+  <h2>About me</h2>
+  <div>
+    <p>I'm a first-generation college student from Nepal, and I've paid my way through school with on-campus jobs and scholarships. I'm now a junior in electrical engineering at SIUE.</p>
+    <p>Building panels at FASTechnology Group got me hooked on design work: taking a set of requirements and a code book and turning them into a system that works when it's switched on. Right now I'm most drawn to designing the electrical systems inside large facilities, from power distribution down to the control panels that run the equipment.</p>
+    <p class="int"><b>What I'm interested in:</b> innovation and optimization. I like finding ways to make systems work better and more efficiently, not only in industrial controls and automation, panel design, and power distribution, but also in everyday life, so that things get a little easier for the people who use them.</p>
+    <ul class="facts">
+      <li><b>B.S. Electrical Engineering</b>SIUE · expected Fall 2027</li>
+      <li><b>Industry experience</b>FASTechnology Group · 7 months</li>
+      <li><b>Research</b>STEM Ambassadors · UDL study on lecture recordings</li>
+      <li><b>On campus</b>Financial Aid Peer Advisor, SIUE</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.work-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:28px}
+.work-h p{margin:0;color:var(--mute);max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
+.card.lead{grid-column:1/-1}
+.card .in{padding:22px 24px 20px;flex:1}
+.tag{font-size:13px;color:var(--blue);font-weight:700}
+.card h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;margin:6px 0 12px}
+.card p{margin:0 0 12px;color:var(--mute)}
+.card ul{margin:0 0 4px;padding-left:20px}
+.card li{margin-bottom:6px}
+.tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);font-size:13px}
+.tb div{padding:9px 14px;border-left:1px solid var(--line);color:var(--mute)}
+.tb div:first-child{border-left:0}
+.tb b{display:block;color:var(--ink);font-size:14px}
+.lead .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px}
+.note{font-size:14px;border:1px dashed var(--line);border-radius:6px;padding:10px 12px;color:var(--mute)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.lead .in{grid-template-columns:1fr}.tb{grid-template-columns:1fr}.tb div{border-left:0;border-top:1px solid var(--line)}.tb div:first-child{border-top:0}}
+</style>
+<section id="work" class="band"><div class="wrap">
+  <div class="work-h"><h2>Selected projects</h2><p>Hands-on hardware first, then design, embedded and software work.</p></div>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<style>
+.skills{background:var(--deep);color:#e9ebe6}
+.skills h2{margin-bottom:24px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.sk div{border-top:3px solid var(--org);padding-top:12px}
+.sk h3{font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid #3a4148;border-radius:999px;padding:5px 12px;font-size:14px;color:#c9ced3}
+.hon{margin-top:30px;color:#a3abb2;font-size:15px}
+.hon b{color:#e9ebe6}
+</style>
+<section id="skills" class="band skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+  <p class="hon"><b>Recognition:</b> STEM Ambassador · ELIAS-DS Explorers fellow, SIUE Center for Predictive Analytics</p>
+</div></section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.contact p{color:var(--mute);margin:14px 0 0;max-width:36em}
+.cl{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.cl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding:14px 18px;border-top:1px solid var(--line)}
+.cl li:first-child{border-top:0}
+.cl span{color:var(--mute);font-size:15px}
+footer{padding:22px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band contact"><div class="wrap">
+  <div>
+    <h2>Let's talk</h2>
+    <p>I'm open to internships, co-ops and conversations with engineers in controls, panel design and power distribution. The fastest way to reach me is email or LinkedIn.</p>
+  </div>
+  <ul class="cl">
+    <li><span>Email</span><a href="mailto:sampurnanath.345@gmail.com"><b>sampurnanath.345@gmail.com</b></a></li>
+    <li><span>Phone</span><a href="tel:+16189172146"><b>(618) 917-2146</b></a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sampurna-nath-39126624b/"><b>linkedin.com/in/sampurna-nath-39126624b</b></a></li>
+    <li><span>Resume</span><a href="https://claude.ai/artifact/GqHL41bBtdGCkJKh51uYym"><b>View my resume</b></a></li>
+    <li><span>Location</span><b>Edwardsville, IL · St. Louis area</b></li>
+  </ul>
+</div></section>
+<footer><div class="wrap">© 2026 Sampurna Nath · Electrical Engineering, SIUE</div></footer>
+
+<script>
+{
+const P=[
+{lead:1,tag:'Industry · FASTechnology Group',t:'Industrial PLC control panels',
+ p:'Seven months building production control panels for industrial and aerospace customers, working from drawings to finished, tested enclosures.',
+ b:['Built 50+ Allen-Bradley PLC-controlled panels to NEC and NFPA 79 standards','Built an aerospace-grade panel held to stricter workmanship and documentation requirements','Did point-to-point continuity testing to verify wiring before power-up','Informally trained newer interns on build and test practices'],
+ note:'Photos of customer panels are left out on purpose to respect client confidentiality.',
+ m:[['When','Aug 2025 – Feb 2026'],['Tools','Allen-Bradley PLCs'],['Standards','NEC · NFPA 79']]},
+{tag:'Power distribution design',t:'Residential electrical distribution plan',
+ p:'Designed a complete residential electrical distribution layout in AutoCAD, sized and laid out to meet the National Electrical Code.',
+ b:['Planned branch circuits and panel layout','Checked the design against NEC requirements'],
+ m:[['When','Spring 2024'],['Tools','AutoCAD'],['Standard','NEC']]},
+{tag:'Embedded systems · ECE 381',t:'STM32 data logger and keypad lock',
+ p:'Bare-metal C firmware on STM32 microcontrollers, working directly with peripherals and interrupts.',
+ b:['Temperature logger using ADC, I²C, SPI and UART with SRAM playback','Password-protected keypad lock that stores its code in EEPROM','Interrupt-driven rotary encoder LED controller'],
+ m:[['Platform','STM32'],['Language','Bare-metal C'],['Interfaces','ADC · I²C · SPI · UART']]},
+{tag:'Analog circuits · ECE 326 / ECE 211',t:'Op-amp amplifiers and filter design',
+ p:'Lab work that pairs hand analysis with simulation and measurement, written up as full engineering reports.',
+ b:['Inverting op-amp amplifiers at gains of −10 and −100 V/V, verified with regression analysis','RLC transient responses: percent overshoot and phase offset','RC filter design checked against LTspice; caught and corrected an impedance error from a misread topology'],
+ m:[['Tools','LTspice · bench instruments'],['Focus','Transient & frequency response'],['Output','Lab reports']]},
+{tag:'Side project · Software',t:'CareerMatch AI',
+ p:'A side project I built using Claude Code: a deployed full-stack web app that matches users to jobs using LLM-driven analysis.',
+ b:['Front end in React and TypeScript; back end in Node.js and Express','SSE streaming, Zod input validation, rate limiting, and PDF/DOCX resume parsing','Deployed to production on Render'],
+ link:['Live site','https://careermatch-ai-ur50.onrender.com/'],
+ m:[['Stack','React · TypeScript'],['Server','Node.js'],['Built with','Claude Code']]},
+{tag:'Research · SIUE STEM Ambassadors',t:'Microsoft Teams as a Universal Design for Learning tool',
+ p:'A four-person student research team studying whether recorded lectures in Microsoft Teams make STEM courses more accessible for all students, including students with disabilities. The study builds on earlier student findings about course pacing, flexible learning and communication with professors.',
+ b:['Designed a study with Organic Chemistry (CHEM 241a, about 50 students) as the STEM pilot class','Wrote pre- and post-surveys measuring satisfaction, how often students use the recordings, and their effect on learning','Moved the project from Zoom to Teams after SIUE changed platforms','Prepared the IRB submission, recruitment flyer with QR survey link, and in-class recruitment presentation','Planned to share results with faculty and students through a poster presentation in Science West'],
+ m:[['Team','4 STEM Ambassadors'],['Methods','Survey design · IRB'],['Focus','Accessibility in STEM']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('cards').innerHTML=P.map(x=>`<article class="card${x.lead?' lead':''}"><div class="in"><div><div class="tag">${esc(x.tag)}</div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div><div><ul>${x.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>${x.note?`<p class="note">${esc(x.note)}</p>`:''}${x.link?`<p><a href="${esc(x.link[1])}">${esc(x.link[0])} →</a></p>`:''}</div></div><div class="tb">${x.m.map(([k,v])=>`<div>${esc(k)}<b>${esc(v)}</b></div>`).join('')}</div></article>`).join('');
+const S=[['Controls & automation',['Allen-Bradley PLCs','Structured Text (learning)','Panel building','Continuity testing']],['Power & codes',['NEC','NFPA 79','AutoCAD','Distribution design']],['Embedded & circuits',['STM32','Bare-metal C','ADC · I²C · SPI · UART','LTspice','Op-amp design']],['Software & research',['Python','React','TypeScript','Node.js','Survey design','IRB protocols']]];
+document.getElementById('sk').innerHTML=S.map(([h,a])=>`<div><h3>${esc(h)}</h3><div class="chips">${a.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
