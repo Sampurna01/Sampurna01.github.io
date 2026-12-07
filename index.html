@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sampurna Nath — Electrical Engineering Portfolio</title>
 <meta name="description" content="Portfolio of Sampurna Nath, Electrical Engineering student at SIUE: industrial PLC control panels, power distribution design, STM32 embedded systems, analog circuits and research.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314181c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23f26b1d' opacity='.25'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='%23f26b1d'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sampurna01.github.io/">
+<meta property="og:title" content="Sampurna Nath — Electrical Engineering Portfolio">
+<meta property="og:description" content="Controls and automation, PLC panel building, power distribution design and embedded systems. EE student at SIUE.">
+<meta property="og:image" content="https://sampurna01.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -57,7 +66,7 @@ nav a:hover{color:var(--org)}
     <p class="role">Electrical Engineering student at Southern Illinois University Edwardsville. I build control panels, embedded systems and power distribution designs.</p>
     <p>I've wired and tested more than 50 PLC-controlled industrial panels, and I'm working toward designing the electrical systems that run factories and large facilities.</p>
     <div class="cta"><a class="btn p" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
-    <p class="seek"><strong>Looking for:</strong> Spring and Summer 2027 internships or co-ops in controls and automation, panel design, or power distribution, in the St. Louis area. B.S.E.E. expected Fall 2027.</p>
+    <p class="seek"><strong>Looking for:</strong> Summer 2027 internships or co-ops in controls and automation, panel design, or power distribution (flexible on location), and part-time Spring 2027 roles in the St. Louis area. B.S.E.E. expected Fall 2027.</p>
   </div>
   <figure class="dia" style="margin:0">
     <svg viewBox="0 0 640 400" role="img" aria-label="One-line diagram: generator, step-up transformer, transmission, distribution panel, PLC control panel, motor and lighting loads">
@@ -180,6 +189,7 @@ footer{padding:22px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1p
   <ul class="cl">
     <li><span>Email</span><a href="mailto:sampurnanath.345@gmail.com"><b>sampurnanath.345@gmail.com</b></a></li>
     <li><span>Phone</span><a href="tel:+16189172146"><b>(618) 917-2146</b></a></li>
+    <li><span>GitHub</span><a href="https://github.com/Sampurna01"><b>github.com/Sampurna01</b></a></li>
     <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sampurna-nath-39126624b/"><b>linkedin.com/in/sampurna-nath-39126624b</b></a></li>
     <li><span>Resume</span><a href="https://claude.ai/artifact/GqHL41bBtdGCkJKh51uYym"><b>View my resume</b></a></li>
     <li><span>Location</span><b>Edwardsville, IL · St. Louis area</b></li>
@@ -196,13 +206,13 @@ const P=[
  note:'Photos of customer panels are left out on purpose to respect client confidentiality.',
  m:[['When','Aug 2025 – Feb 2026'],['Tools','Allen-Bradley PLCs'],['Standards','NEC · NFPA 79']]},
 {tag:'Power distribution design',t:'Residential electrical distribution plan',
- p:'Designed a complete residential electrical distribution layout in AutoCAD, sized and laid out to meet the National Electrical Code.',
- b:['Planned branch circuits and panel layout','Checked the design against NEC requirements'],
- m:[['When','Spring 2024'],['Tools','AutoCAD'],['Standard','NEC']]},
+ p:'Designed a complete apartment electrical layout in AutoCAD, from outlet, lighting and circuit placement to the panel, sized to meet the National Electrical Code.',
+ b:['Performed NEC load calculations and sized branch circuits and breakers','Produced a single-line diagram and panel schedule','Built a cost estimate in Excel covering the full project'],
+ m:[['When','Spring 2024'],['Tools','AutoCAD · Excel'],['Standard','NEC']]},
 {tag:'Embedded systems · ECE 381',t:'STM32 data logger and keypad lock',
  p:'Bare-metal C firmware on STM32 microcontrollers, working directly with peripherals and interrupts.',
- b:['Temperature logger using ADC, I²C, SPI and UART with SRAM playback','Password-protected keypad lock that stores its code in EEPROM','Interrupt-driven rotary encoder LED controller'],
- m:[['Platform','STM32'],['Language','Bare-metal C'],['Interfaces','ADC · I²C · SPI · UART']]},
+ b:['Temperature logger using ADC, I²C, SPI and UART with SRAM playback','Password-protected keypad lock that stores its code in EEPROM','Stepper motor control','Interrupt-driven rotary encoder LED controller'],
+ m:[['Platform','STM32F072B-DISCO'],['Language','Bare-metal C'],['Interfaces','ADC · I²C · SPI · UART']]},
 {tag:'Analog circuits · ECE 326 / ECE 211',t:'Op-amp amplifiers and filter design',
  p:'Lab work that pairs hand analysis with simulation and measurement, written up as full engineering reports.',
  b:['Inverting op-amp amplifiers at gains of −10 and −100 V/V, verified with regression analysis','RLC transient responses: percent overshoot and phase offset','RC filter design checked against LTspice; caught and corrected an impedance error from a misread topology'],
