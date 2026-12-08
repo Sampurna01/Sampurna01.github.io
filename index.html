@@ -146,6 +146,7 @@ nav a:hover{color:var(--org)}
 .tb div:first-child{border-left:0}
 .tb b{display:block;color:var(--ink);font-size:14px}
 .lead .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px}
+.shot{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:#fff;margin-top:8px}
 .note{font-size:14px;border:1px dashed var(--line);border-radius:6px;padding:10px 12px;color:var(--mute)}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.lead .in{grid-template-columns:1fr}.tb{grid-template-columns:1fr}.tb div{border-left:0;border-top:1px solid var(--line)}.tb div:first-child{border-top:0}}
 </style>
@@ -213,6 +214,11 @@ const P=[
  p:'Bare-metal C firmware on STM32 microcontrollers, working directly with peripherals and interrupts.',
  b:['Temperature logger using ADC, I²C, SPI and UART with SRAM playback','Password-protected keypad lock that stores its code in EEPROM','Stepper motor control','Interrupt-driven rotary encoder LED controller'],
  m:[['Platform','STM32F072B-DISCO'],['Language','Bare-metal C'],['Interfaces','ADC · I²C · SPI · UART']]},
+{tag:'Signals & systems · ECE 351',t:'Reading engine speed from dashboard vibration',
+ p:'Used my phone\'s accelerometer and the FFT to measure my 2007 Camry\'s engine speed to within about ±3 RPM, compared with about ±100 RPM on its analog tachometer.',
+ b:['Recorded 19 runs of dashboard vibration with phyphox: idle, idle with the A/C on, and a steady 2000 RPM','Found the 4-cylinder firing peak with a Hann-windowed FFT and converted it to engine speed (RPM = 30 × f): 22.5 Hz gave 674 RPM at idle, and about 66 Hz gave about 2000 RPM','Switched to the 422 Hz sensor at 2000 RPM so the firing harmonic would not alias into a false peak','Used 2 s sliding windows to catch the idle rising to about 780 RPM when the A/C compressor kicked in','Analysis in Python with NumPy and Matplotlib, with code written with help from Claude'],
+ img:['ece351-spectra.jpg','Vibration spectra at idle with A/C off, idle with A/C on, and 2000 RPM, showing the firing peak near 22.5 Hz at idle and its harmonics at 2000 RPM'],
+ m:[['When','Fall 2026'],['Tools','phyphox · Python · NumPy'],['Result','±3 RPM vs ±100 RPM']]},
 {tag:'Analog circuits · ECE 326 / ECE 211',t:'Op-amp amplifiers and filter design',
  p:'Lab work that pairs hand analysis with simulation and measurement, written up as full engineering reports.',
  b:['Inverting op-amp amplifiers at gains of −10 and −100 V/V, verified with regression analysis','RLC transient responses: percent overshoot and phase offset','RC filter design checked against LTspice; caught and corrected an impedance error from a misread topology'],
@@ -228,8 +234,8 @@ const P=[
  m:[['Team','4 STEM Ambassadors'],['Methods','Survey design · IRB'],['Focus','Accessibility in STEM']]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('cards').innerHTML=P.map(x=>`<article class="card${x.lead?' lead':''}"><div class="in"><div><div class="tag">${esc(x.tag)}</div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div><div><ul>${x.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>${x.note?`<p class="note">${esc(x.note)}</p>`:''}${x.link?`<p><a href="${esc(x.link[1])}">${esc(x.link[0])} →</a></p>`:''}</div></div><div class="tb">${x.m.map(([k,v])=>`<div>${esc(k)}<b>${esc(v)}</b></div>`).join('')}</div></article>`).join('');
-const S=[['Controls & automation',['Allen-Bradley PLCs','PLC I/O wiring','VFDs','Structured Text (learning)','Schematic & wiring diagram reading','Backplate drilling & component mounting','Terminal blocks, contactors & breakers','Grounding','Point-to-point continuity testing','Fault diagnosis','QC inspection & rework']],['Power & codes',['NEC','NFPA 79','AutoCAD','Distribution design']],['Embedded & circuits',['STM32','Bare-metal C','ADC · I²C · SPI · UART','LTspice','Op-amp design']],['Software & data',['Python','MATLAB','C / C++','Excel','R','Power BI','Claude & Claude Code']]];
+document.getElementById('cards').innerHTML=P.map(x=>`<article class="card${x.lead?' lead':''}"><div class="in"><div><div class="tag">${esc(x.tag)}</div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div><div><ul>${x.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>${x.note?`<p class="note">${esc(x.note)}</p>`:''}${x.link?`<p><a href="${esc(x.link[1])}">${esc(x.link[0])} →</a></p>`:''}${x.img?`<img class="shot" src="${esc(x.img[0])}" alt="${esc(x.img[1])}" loading="lazy">`:''}</div></div><div class="tb">${x.m.map(([k,v])=>`<div>${esc(k)}<b>${esc(v)}</b></div>`).join('')}</div></article>`).join('');
+const S=[['Controls & automation',['Allen-Bradley PLCs','PLC I/O wiring','VFDs','Structured Text (learning)','Schematic & wiring diagram reading','Backplate drilling & component mounting','Terminal blocks, contactors & breakers','Grounding','Point-to-point continuity testing','Fault diagnosis','QC inspection & rework']],['Power & codes',['NEC','NFPA 79','AutoCAD','Distribution design']],['Embedded & circuits',['STM32','Bare-metal C','ADC · I²C · SPI · UART','LTspice','Op-amp design']],['Software & data',['Python','MATLAB','C / C++','Excel','R','Power BI','FFT & spectral analysis','Claude & Claude Code']]];
 document.getElementById('sk').innerHTML=S.map(([h,a])=>`<div><h3>${esc(h)}</h3><div class="chips">${a.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');
 }
 </script>
